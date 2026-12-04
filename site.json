@@ -1,0 +1,77 @@
+{
+  "appName": "Ai Tattoo",
+  "tagline": "Generate Tattoo Online",
+  "description": "Bring your tattoo ideas to life with AI Tatto Design: Font, Stencil, an all-in-one AI tattoo design app that helps you create, preview, and explore unique tattoo concepts before you ink.\n\n✍️ Create Script Tattoos & Custom Designs\n\nGenerate stunning tattoo font designs and personalized layouts that match your vision.\n\n🔹 Create script tattoo designs with custom text and styles\n🔹 Explore unique lettering tattoo and font design options\n🔹 Build custom ink art that reflects your meanings\n\n🤖 AI Tattoo Generator & Design Ideas\n\nTatto Script works as a smart tattoo ideas generator, helping you discover fresh concepts based on styles, themes, and personal meaning.\n\n🔹 AI tattoo generator for instant creative results\n🔹 Generate unique tattoo design concepts\n\n🖼️ Try Tattoos on Your Photo\n\n🔹 Virtual tattoo maker with real-time preview\n🔹 Try tattoos on different body parts (arm, ankle, finger, etc.)\n🔹 Resize, reposition, and refine your design\n\n🧽 Remove or Edit Existing Tattoos\n\nEasily erase unwanted tattoos or modify existing ones using AI-powered editing tools.\n\n🔹 Remove tattoos from photos cleanly\n🔹 Edit and redesign existing tattoo styles\n🔹 Experiment freely without permanent changes\n\n🔍 Tattoo Meaning & Inspiration\n\nUpload any tattoo image to learn its meaning, symbolism, and cultural background. Great for finding deeper connections behind your ink.\n\n🔹 AI-powered tattoo meaning explanation\n🔹 Learn symbolism, history, and personal interpretations\n🔹 Get inspired by meaningful tattoo ideas\n\n📚 Tattoo Gallery & Artist Finder\n\nExplore a growing library of designs and discover styles that fit you.\n🔹 Explore a rich tattoo gallery and design ideas\n🔹 Save and manage your favorite tattoo concepts\n🔹 Discover styles from modern to classic\n\nThis AI Tatto Design: Font, Stencil always needs your recommendation and feedback to be immensely improved. We’d like to receive further suggestions from our beloved users with a deep sincerity. Thank you very much ❤️",
+  "features": [
+    "Generate tattoo ideas with AI",
+    "Try a tattoo on your photo",
+    "Retouch or remove tattoos",
+    "Explore what a tattoo means",
+    "Browse the tattoo gallery",
+    "Design a script tattoo"
+  ],
+  "languages": [
+    "en"
+  ],
+  "companyName": "Metaserve AI Studio",
+  "companyAddress": "",
+  "contactEmail": "appcalories@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "Meta Audience Network",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.tattoo.design.maker.art.editor",
+  "packageName": "com.tattoo.design.maker.art.editor",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {
+      "file": "assets/img/app-icon.webp",
+      "source": "PM attachment",
+      "usage": "Brand icon"
+    },
+    {
+      "file": "assets/img/screenshot-01.webp",
+      "source": "store",
+      "feature": "Try a tattoo on your photo",
+      "url": "https://play.google.com/store/apps/details?id=com.tattoo.design.maker.art.editor"
+    },
+    {
+      "file": "assets/img/screenshot-02.webp",
+      "source": "PM attachment",
+      "feature": "Generate tattoo ideas with AI"
+    },
+    {
+      "file": "assets/img/screenshot-03.webp",
+      "source": "PM attachment",
+      "feature": "Explore what a tattoo means"
+    },
+    {
+      "file": "assets/img/screenshot-04.webp",
+      "source": "PM attachment",
+      "feature": "Retouch or remove tattoos"
+    },
+    {
+      "file": "assets/img/screenshot-05.webp",
+      "source": "PM attachment",
+      "feature": "Browse the tattoo gallery"
+    },
+    {
+      "file": "assets/img/screenshot-06.webp",
+      "source": "PM attachment",
+      "feature": "Browse the tattoo gallery"
+    }
+  ]
+}
