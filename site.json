@@ -34,8 +34,8 @@
   "packageName": "com.tattoo.design.maker.art.editor",
   "store": "Google Play",
   "platform": "android",
-  "siteUrl": null,
-  "hosting": null,
+  "siteUrl": "https://gentattooonline.vercel.app",
+  "hosting": "vercel",
   "images": [
     {
       "file": "assets/img/app-icon.webp",
