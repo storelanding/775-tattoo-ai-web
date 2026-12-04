@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://gentattooonline.vercel.app/sitemap.xml
