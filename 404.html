@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page Not Found | Ai Tattoo</title>
+  <meta name="description" content="Return to the Ai Tattoo homepage.">
+  <meta name="theme-color" content="#100d16">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Page Not Found | Ai Tattoo">
+  <meta property="og:description" content="Return to the Ai Tattoo homepage.">
+  <meta property="og:image" content="assets/img/app-icon.webp">
+  <script>
+    // Hosts can serve this document at the nested URL that returned a 404.
+    if (/^https?:$/.test(location.protocol) && !/\/404(?:\.html)?\/?$/.test(location.pathname)) {
+      const depth = location.pathname.split("/").length - 2;
+      if (depth > 0) {
+        const base = document.createElement("base");
+        base.href = "../".repeat(depth);
+        document.head.append(base);
+        document.addEventListener("DOMContentLoaded", () => {
+          document.querySelector(".skip-link").href = new URL("#main", location.href).href;
+        });
+      }
+    }
+  </script>
+  <link rel="icon" href="assets/img/app-icon.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="assets/img/app-icon.webp">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/img/app-icon.webp" width="42" height="42" alt="">Ai Tattoo</a>
+    <nav aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#screens">Screens</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap legal error"><p class="eyebrow">404</p><h1>Page not found</h1><p>Return to the Ai Tattoo homepage to explore the Android app.</p><a class="button" href="index.html">Back to home <span aria-hidden="true">↗</span></a></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><p>© 2026 Metaserve AI Studio</p><a href="mailto:appcalories@gmail.com">appcalories@gmail.com</a></div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="policies.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
