@@ -154,6 +154,40 @@ summary::marker { color: var(--brand); }
 .legal h2 { margin: 2.25rem 0 .55rem; font-size: 1.4rem; }
 .legal p:not(.eyebrow), .legal ul { color: var(--muted); }
 .effective { margin-bottom: 1.4rem; }
+
+.policy { line-height: 1.65; }
+.policy > section { margin-top: 2.75rem; scroll-margin-top: 1.5rem; }
+.policy h2 { margin: 0 0 .75rem; }
+.policy h3 { margin: 1.3rem 0 .5rem; font-size: 1.08rem; }
+.policy section p + p { margin-top: .8rem; }
+.policy li + li { margin-top: .4rem; }
+.policy-summary {
+  margin-block: 2rem;
+  padding: 1.25rem;
+  border-inline-start: .25rem solid var(--brand);
+  border-radius: .5rem;
+  background: var(--surface);
+}
+.policy-summary ul, .policy-contents ol { margin: 0; padding-inline-start: 1.5rem; }
+.policy-contents ol { color: var(--muted); }
+.policy-contents h2 { scroll-margin-top: 1.5rem; }
+.policy-contents li { break-inside: avoid; }
+.policy-contents a { color: var(--brand); text-decoration: underline; }
+.policy-top { display: inline-block; margin-top: 1rem; font-size: .9rem; }
+.policy-table { overflow-x: auto; margin-block: 1rem; }
+.policy-table table { width: 100%; min-width: 29rem; border-collapse: collapse; }
+.policy-table th, .policy-table td {
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+.policy-table thead { background: var(--surface); }
+.policy-table td { color: var(--muted); }
+
+@media (min-width: 44rem) {
+  .policy-contents ol { columns: 2; column-gap: 2.75rem; }
+}
 .error .button { margin-top: 1.5rem; }
 
 @media (min-width: 48rem) {
